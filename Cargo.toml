@@ -1,0 +1,9 @@
+[package]
+name = "file_md"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.100"
+indicatif = "0.18.1"
+reqwest = {version = "0.12.24", features = ["blocking"]}
